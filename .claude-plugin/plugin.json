@@ -1,0 +1,15 @@
+{
+  "name": "notice-do",
+  "displayName": "Notice",
+  "version": "1.0.0",
+  "description": "Keeps the work you do with Claude up to date in Notice. Add it if you want Claude to save your tasks, what gets finished and what you decide there.",
+  "author": { "name": "Notice Technologies", "url": "https://notice.do" },
+  "homepage": "https://notice.do",
+  "license": "MIT",
+  "keywords": ["notice", "work tracking", "tasks", "decisions"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://notice.do/connect",
+  "supportUrl": "https://notice.do/connect#contact-title",
+  "privacyPolicyUrl": "https://notice.do/privacy-policy",
+  "termsOfServiceUrl": "https://notice.do/terms-of-service"
+}

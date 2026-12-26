@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "notice": {
+      "type": "http",
+      "url": "https://notice.do/mcp"
+    }
+  }
+}
