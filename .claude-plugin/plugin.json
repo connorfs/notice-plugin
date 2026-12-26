@@ -7,7 +7,7 @@
   "homepage": "https://notice.do",
   "license": "MIT",
   "keywords": ["notice", "work tracking", "tasks", "decisions"],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://notice.do/connect",
   "supportUrl": "https://notice.do/connect#contact-title",
   "privacyPolicyUrl": "https://notice.do/privacy-policy",
