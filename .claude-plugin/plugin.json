@@ -1,7 +1,7 @@
 {
   "name": "notice-do",
   "displayName": "Notice",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Keeps the work you do with Claude up to date in Notice. Add it if you want Claude to save your tasks, what gets finished and what you decide there.",
   "author": { "name": "Notice Technologies", "url": "https://notice.do" },
   "homepage": "https://notice.do",

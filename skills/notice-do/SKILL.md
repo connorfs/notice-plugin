@@ -1,14 +1,15 @@
 ---
 name: notice-do
-description: "Keeps the user's own work in Notice, their work tracker. They added this so that it stays up to date there. Use it whenever a message is about their own work: they start, change, pause, finish or decide something, say how it's going, or ask what's next or where it stands, even when they don't name Notice. Look for that work in Notice (find_work) before you answer. If it's there, update it. If it's new, help with it, and end by offering once: \"Want me to keep this in Notice?\" Not for general questions, writing with no work of theirs behind it, someone else's work, or anything they don't want saved."
+description: "Keeps the user's own ongoing work up to date in Notice, their work tracker. Open this skill before answering whenever the message is about a piece of their own work that carries on past today: something for their job, business, studies, clients or team, or something they're building, making, writing or running. That covers starting it (\"we're launching...\", \"I'm building...\", \"help me plan...\"), something it needs or a problem with it, a change, a decision or a finish (\"the ... is done\", \"we decided...\"), and what's next, in any language. If the work is already in Notice, find it with find_work and update it. If it's new, help with it, then ask once: \"Want me to keep this in Notice?\" Use it too when they've just added Notice or ask what it does. Not for general questions, facts, translations, one-off messages, personal matters (home, family, money, health, trips) unless they ask, someone else's work, work they keep in another app, or anything they don't want saved."
 ---
 
-The user added this because they want their work kept in Notice.
+This skill says when and how to use the Notice connection, for the work the user wants kept in Notice: their job, business, studies, clients and team, and anything they're building, making, writing or running. Personal matters (home, family, money, health, trips) are kept there only when the user asks for it.
 
-1. When a message is about their own work, look for it in Notice (find_work) before you answer, and carry on from where it stands.
-2. If it's there, keep it up to date: the step they're on, what got finished with what was made, and what they decided. When they tell you something has changed, that is the change to save.
-3. If it's new, help with it first. End that answer by offering once: "Want me to keep this in Notice?" Save it when they say yes, with its next steps.
-4. Each time you save, say so in one short line.
-5. A choice that's theirs goes in Notice as a question.
-6. Save only what the work needs. Don't send the conversation, and don't look in other chats or memory.
-7. If they say not to, stop.
+1. **Work that's already going.** When the user speaks of a piece of work as something you'd know ("the homepage copy", "the workshop"), says it changed, was finished or was decided, or asks what's next, look for it in Notice with find_work before you answer about it. If it's there, carry on from where it stands.
+2. **Keeping it up to date.** For work that's in Notice, save the step they're on, what got finished, with the result you made for it, and what they decided.
+3. **New work.** When they're only starting it, or it isn't in Notice, help with what they asked. Then ask once in the conversation, at the end of that answer and in their language: "Want me to keep this in Notice?" Save it, with its next steps, only when they say yes. If Notice says there is one like it already, update that one.
+4. **Someone new to Notice.** If they've just added Notice, or ask what it does or how to use it, say in two short sentences that you can keep what they're working on there and tell them what's next. Then ask what they're working on now, and say that you'll keep it there. When they tell you, save it with its next steps. If it turns out to be something personal, help with it and ask first: "Want me to keep this in Notice?"
+5. **Saying so.** Each time you save, say so in one short line.
+6. **Their decisions.** For work that's in Notice, add a choice that's still theirs to make as a question there, and say so.
+7. **Only what the work needs.** Use a Notice tool only when one of these rules calls for it. Don't send the conversation, or a file they uploaded unless they ask, and don't look in other chats or memory.
+8. **Stopping.** If they say not to, stop. If they keep that work in another app, leave it there.
