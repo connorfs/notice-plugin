@@ -2,10 +2,11 @@
 
 Keeps the work you do with Claude up to date in Notice, a work tracker. Add it if you want Claude to save your tasks, what gets finished and what you decide there.
 
-It has two parts:
+It has three parts:
 
 - **The connection** lets Claude read and update your Work items in Notice, with your own sign-in. It is Notice's own connector, the one already in Claude's directory.
 - **The skill** tells Claude when to use it: for your own work that carries on past today, not for general questions. Personal matters are kept only when you say so.
+- **A start note, for Claude Code and Cowork.** When a session starts, one command prints a short text file from this plugin, `hooks/start.md`. It tells Claude to offer Notice for bigger pieces of work and to leave small jobs alone.
 
 ## Use it
 
@@ -31,7 +32,7 @@ They work from an empty account, with Full access.
 
 ## What it sends
 
-The connection talks only to Notice, at https://notice.do/mcp. Claude sends a few words to search for your work, reads it from there, and sends what the work needs: its name, its steps, results Claude made for it and what you decided. It's told not to send your conversation, and to send a file you uploaded only if you ask. The plugin holds no key and runs nothing on your computer. You choose what Claude may do in Notice, under Agents, where you can change it or disconnect at any time.
+The connection talks only to Notice, at https://notice.do/mcp. Claude sends a few words to search for your work, reads it from there, and sends what the work needs: its name, its steps, results Claude made for it and what you decided. It's told not to send your conversation, and to send a file you uploaded only if you ask. The plugin holds no key. The one command it runs prints its own start note, and sends nothing. You choose what Claude may do in Notice, under Agents, where you can change it or disconnect at any time.
 
 ## If something isn't working
 
